@@ -1,0 +1,38 @@
+Digital Appliances ON/OFF Control Panel
+
+1. Project Introduction
+
+This project is designed to control digital appliances using an FPGA board.
+
+2. Objective
+
+- To design a digital ON/OFF control panel.
+- To control outputs using input switches.
+- To understand Verilog HDL and FPGA implementation.
+
+3. Hardware Used
+
+- Vichark Strike Lite FPGA Board
+- Input switches
+- LEDs
+
+4. Software Used
+
+- GO Configure
+- Verilog HDL
+
+5. Working Principle
+
+The input switches are used to control the corresponding LED outputs. When a switch is turned ON, the respective LED turns ON. When the switch is turned OFF, the LED turns OFF.
+
+6. Implementation
+
+The project is implemented using Verilog HDL and tested through simulation.
+
+7. Simulation Results
+
+The waveform image is included in this repository as evidence of simulation.
+
+8. Conclusion
+
+This project demonstrates the basic working of a digital appliance control panel using FPGA technology and Verilog HDL.
